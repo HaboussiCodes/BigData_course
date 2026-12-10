@@ -2,3 +2,6 @@ data/
 venv/
 .ipynb_checkpoints/
 __pycache__/
+.jupyter_runtime/
+.jupyter_config/
+.jupyter_data/
